@@ -9,7 +9,6 @@ Final-year Computer Science student at Manipal University Jaipur, graduating Jul
 
 ### Open source
 
-29 merged pull requests in 19 projects since October 2026. Most started as a bug I reproduced with a failing test first.
 
 | Project | Fix |
 |---|---|
